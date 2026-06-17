@@ -1,0 +1,6 @@
+{
+  "name": "BMW Excellence",
+  "description": "Experience precision German engineering, luxury craftsmanship, and exhilarating performance redefined for a new era of mobility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
